@@ -1,2 +1,2 @@
 # SteerSMT
-SteerSMT: LLM-Guided SMT Solving via User Propagatio
+SteerSMT: LLM-Guided SMT Solving via User Propagation
