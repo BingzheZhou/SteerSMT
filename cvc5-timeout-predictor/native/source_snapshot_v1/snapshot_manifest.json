@@ -1,0 +1,22 @@
+{
+  "binary_reproducibility_tested": false,
+  "compiler_invocations": 0,
+  "file_N": 5306,
+  "network_calls": 0,
+  "per_TU_precedence_preserved_in": "source_lock.json:translation_units",
+  "provider_calls": 0,
+  "schema": "steersmt_tested_cvc5_native_source_snapshot_v1",
+  "solver_queries": 0,
+  "source_lock_sha256": "83a4a2d56c33f406443e74ed8a18eae2f07b0a5f613c79dda6a78bd4072cb0b0",
+  "stacks": {
+    "arithmetic": {
+      "CLI_sha256": "9051f09352137f43e2ea46c56d8745a67899e3c82c1236edc8a50cc4edaed4d0",
+      "core_sha256": "d83e88fcf8cc91f770b639f3d56c6febc1de4bebc6a489573b4204cd278f1a05",
+      "release_closure_sha256": "a7c476c21177078236db1c3c6122c41db870abeba8eaedb3be7e64e26733ea5e"
+    },
+    "bv": {
+      "CLI_sha256": "e0e631a7c4d20502bc4ace3893c28029479fde98698851b21c8c6d690121f83f",
+      "core_sha256": "f389376c9b819bed3ee3749ea07604c72831d9f2cb161dc1d8e4d5d41ae7a20a"
+    }
+  }
+}
